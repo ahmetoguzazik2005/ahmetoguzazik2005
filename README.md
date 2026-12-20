@@ -16,13 +16,9 @@ mostly in Unity and Java, and I'm most interested in game development and simula
 **[Battlesight: Tank Builder](https://github.com/ahmetoguzazik2005/Battlesight)**: a tank combat
 and tank design game in Unity (C#), under my studio name AOA.
 
-- 35 historical tanks (1939–1970) built to real dimensions, with angle-based armour, ricochets,
-  overmatch and spaced armour
-- A Tank Builder: hull, turret, gun, eleven armour plates, engine and suspension; weight comes
-  from the steel
-- Computer team-mates that take hull-down positions, flank and focus fire, and an orders map
-  to command up to 15 tanks
-- Procedural and hand-made maps with seasons, weather and time of day
+- 35 historical tanks from 1939 to 1970, modelled on the real vehicles
+- A Tank Builder for designing your own tanks
+- Command up to 15 tanks a side, on battlefields in every season
 - About 125,000 lines of C#; preparing for a Steam release
 
 ---
@@ -73,3 +69,9 @@ the assignments they are already working on. Reviewers also earn ranks as they c
 - **YET Akademi**, academic coach
 
 🇹🇷 Turkish (native) · 🇬🇧 English
+
+---
+
+### 📫 Contact
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ahmet%20O%C4%9Fuz%20Az%C4%B1k-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmet-o%C4%9Fuz-az%C4%B1k-429918233/)
