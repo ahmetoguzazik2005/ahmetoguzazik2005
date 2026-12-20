@@ -75,3 +75,4 @@ the assignments they are already working on. Reviewers also earn ranks as they c
 ### 📫 Contact
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ahmet%20O%C4%9Fuz%20Az%C4%B1k-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmet-o%C4%9Fuz-az%C4%B1k-429918233/)
+[![Email](https://img.shields.io/badge/Email-oguz.azik%40ug.bilkent.edu.tr-1F4E99?style=flat-square&logo=maildotru&logoColor=white)](mailto:oguz.azik@ug.bilkent.edu.tr)
