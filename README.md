@@ -3,7 +3,7 @@
 Computer Engineering student at **Bilkent University** in Ankara (graduating 2028). I make games,
 mostly in Unity and Java, and I'm most interested in game development and simulation software.
 
-🎯 Looking for a **game or simulation internship for summer 2027**.
+🎯 Looking for a **internship for summer 2027**.
 
 ---
 
